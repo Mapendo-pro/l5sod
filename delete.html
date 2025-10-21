@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Delete User</title>
+</head>
+
+   <div class="button">
+    <a href="/insert.html">insert</a>
+    <a href="/select.html">select</a>
+    <a href="/update.html">update</a>
+    <a href="/delete.html">delete</a>
+    </div><br><br><br><br><br>
+<body>
+    <h2>Delete User</h2>
+    <form id="deleteForm" method="post" action="/delete">
+        <label for="id">Enter User ID to delete:</label><br>
+        <input type="number" id="idInput" name="id" required><br><br>
+        <input type="submit" value="Delete">
+    </form>
+
+    <br>
+    <a href="/">Go back</a>
+</body>
+</html>
